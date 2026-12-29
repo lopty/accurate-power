@@ -1,0 +1,22 @@
+{
+  "name": "accurate-power",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5180",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs",
+    "check:urls": "node scripts/check-migration.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "lucide-react": "^0.453.0",
+    "wouter": "^3.3.5"
+  },
+  "devDependencies": {
+    "vite": "^7.3.6",
+    "@vitejs/plugin-react": "^4.7.0"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "preservedBusinessUrls": 72,
+  "excludedLegacyUrls": 17,
+  "staticPages": 76,
+  "redirects": {
+    "/generator-supplier-in-kuwait/": "/generator-suppliers-in-kuwait/",
+    "/perkins-generator/": "/perkins-generators/"
+  },
+  "failures": []
+}
